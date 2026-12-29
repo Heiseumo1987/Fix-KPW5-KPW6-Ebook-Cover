@@ -1,3 +1,6 @@
+[Uploading Kindle离线传书工具-v11.2.zip…]()
+<img width="1272" height="1696" alt="screenshot_2026_12_29T15_00_08+0800" src="https://github.com/user-attachments/assets/d045b7fe-7753-49cf-8562-a1351de7a49b" />
+<img width="1272" height="1696" alt="screenshot_2026_12_29T14_59_59+0800" src="https://github.com/user-attachments/assets/41f12ae0-59d6-4778-a209-cce0018e5738" />
 本软件用于解决Kindle KPW6本地上传书籍书籍封面不显示问题；
 此软件KPW6和KPW5通用，启动软件连接设备后自动识别；
 相当于电脑中本地下载的电子书籍综合管理工具，类似图书馆功能，具备增删改查、上传、修复等功能；
